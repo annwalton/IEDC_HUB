@@ -1,0 +1,14 @@
+/* App.css */
+/* Reset default restrictions so Tailwind can take over */
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+
+/* Optional: Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}

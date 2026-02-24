@@ -1,0 +1,15 @@
+/* index.css */
+@import "tailwindcss";
+
+:root {
+  /* SCMS Official-ish Colors */
+  --primary: #8B0000;   /* Dark Red/Maroon */
+  --secondary: #a51d1d; /* Slightly lighter red */
+  --accent: #FFD700;    /* Gold */
+  --light: #f8f9fa;     /* Light Gray for backgrounds */
+}
+
+body {
+  background-color: var(--light);
+  color: #333;
+}
